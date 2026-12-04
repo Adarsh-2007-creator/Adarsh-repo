@@ -20,7 +20,7 @@ This repository contains Python/Jupyter Notebook implementations of fundamental 
   * **Validation:** Benchmarked against the similarity Blasius solution solved via the 4th-order Runge–Kutta (RK4) method.
 
 ### 4. Compressible Flow Relations
-* **`Isentropic flow relations.ipynb`** — Quasi-1D isentropic gas dynamics relations for compressible nozzle flows across Mach number regimes.
+* **`Isentropic flow relations.ipynb`** — Quasi-1D isentropic gas dynamics relations.
 * **`Oblique shock relations.ipynb`** — &theta;-&beta;-M relations and downstream property calculations across oblique shock waves.
 
 ## Tools & Libraries
